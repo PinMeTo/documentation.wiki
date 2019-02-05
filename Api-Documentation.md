@@ -50,11 +50,11 @@ These tokens are unique and should be stored securely.
 
 ##### Example result
 
-```
+```Javascript
 {
-token_type: 'bearer',
-access_token: '3feb95961a4dfbe3277f0c55a8c73eabd29cee7e',
-expires_in: 3600
+  token_type: 'bearer',
+  access_token: '3feb95961a4dfbe3277f0c55a8c73eabd29cee7e',
+  expires_in: 3600
 }
 ```
 
@@ -190,7 +190,7 @@ If you have your access token you can get information about all your locations.
 
 ##### Example result
 
-```
+```Javascript
 {
   "data": [
     {
@@ -554,7 +554,7 @@ If you have your access token you can get information about one location
 
 ##### Example result
 
-```
+```Javascript
 {
   "data": {
     "name": "Name of location"
