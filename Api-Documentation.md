@@ -62,14 +62,18 @@ These tokens are unique and should be stored securely.
 ### Curl call to get access_token
 To quickly validate that your app credentials work. Run this curl row in your terminal
 
-`curl -d "grant_type=client_credentials" --user &lt;&lt;app_id&gt;&gt;:&lt;&lt;app_secret&gt;&gt; https://api.pinmeto.com/oauth/token`
-
+```
+curl -d "grant_type=client_credentials" --user <<app_id>>:<<app_secret>> https://api.pinmeto.com/oauth/token
+```
 
 
 ## Fetch all locations
 If you have your access token you can get information about all your locations.
 ### Endpoint `/v1/<<account_id>>/locations`
-`https://api.pinmeto.com/v1/<<account_id>>/locations?access_token=YOUR_ACCESS_TOKEN`. 
+
+```
+https://api.pinmeto.com/v1/<<account_id>>/locations?access_token=YOUR_ACCESS_TOKEN
+```
 
 #### Parameters
 
