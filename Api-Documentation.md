@@ -768,7 +768,7 @@ Note that the name of a location is no longer possible to update using the api. 
 ##### Example of PUT request with access_token in Authorization-header
 
 ```
-PUT /v1/<<account_i>>/locations/YOUR_STORE_ID HTTP/1.1
+PUT /v1/<<account_id>>/locations/YOUR_STORE_ID HTTP/1.1
 Authorization: 'Bearer 77813e40da005550c53bd8e06fc59e8ae76e2694'
 Host: https://api.pinmeto.com
 Content-Type: application/json
