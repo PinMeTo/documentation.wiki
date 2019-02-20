@@ -94,8 +94,8 @@ If you have your access token you can get information about all your locations.
 			<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
 <li ng-show="customFacebookName"><b>facebookName</b>: (String)</li-->
 			<li><b>storeId</b>: (String)</li>
-			<li><b>shortDescription</b>: (String)</li>
-			<li><b>longDescription</b>: (String)</li>
+			<li><b>shortDescription</b>: (String, max length 240)</li>
+			<li><b>longDescription</b>: (String, max length 750)</li>
 			<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 			<li><b>openingDate</b>: (String)</li>
 			<li><b>contact</b>: (Object)
@@ -463,8 +463,8 @@ If you have your access token you can get information about one location
 			<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
 	<li ng-show="customFacebookName"><b>facebookName</b>: (String)</li-->
 			<li><b>storeId</b>: (String)</li>
-			<li><b>shortDescription</b>: (String)</li>
-			<li><b>longDescription</b>: (String)</li>
+			<li><b>shortDescription</b>: (String, max length 240)</li>
+			<li><b>longDescription</b>: (String, max length 750)</li>
 			<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 			<li><b>contact</b>: (Object)
 				<ul>
@@ -701,8 +701,8 @@ Note that the name of a location is no longer possible to update using the api. 
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
 	<li ng-show="customFacebookName"><b>facebookName</b>: (String)</li-->
-	<li><b>shortDescription</b>: (String)</li>
-	<li><b>longDescription</b>: (String)</li>
+	<li><b>shortDescription</b>: (String, max length 240)</li>
+	<li><b>longDescription</b>: (String, max length 750)</li>
 	<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 	<li><b>contact</b>: (Object)
 		<ul>
@@ -848,8 +848,8 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String) <b>required</b></li>
 <li ng-show="customFacebookName"><b>facebookName</b>: (String) <b>required</b></li-->
 	<li><b>storeId</b>: (String) <b>required</b></li>
-	<li><b>shortDescription</b>: (String)</li>
-	<li><b>longDescription</b>: (String)</li>
+	<li><b>shortDescription</b>: (String, max length 240)</li>
+	<li><b>longDescription</b>: (String, max length 750)</li>
 	<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 	<li><b>contact</b>: (Object) <b>required</b>
 		<ul>
