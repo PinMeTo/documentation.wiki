@@ -13,6 +13,7 @@ PinMeTo API v1 is JSON API for get and update information about your locations.
 - SpecialOpenHours: use [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) formatting of strings
 ie. *YYYY-MM-DDTHH:mm:ss.sssZ*
   - When setting closed dates (`isClosed: true`) an entry is needed for each day that is closed.
+  - Cannot last longer than 24 hours, must end at latest 1159.
 
 ## Rate limit
 You are allowed to do 3600 request/hour. In the header from each response you get information about your
