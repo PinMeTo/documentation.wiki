@@ -185,6 +185,11 @@ If you have your access token you can get information about all your locations.
 							<li><b>link</b>: (String)</li>
 						</ul>
 					</li>
+					<li><b>bing</b>: (Object)
+						<ul>
+							<li><b>link</b>: (String)</li>
+						</ul>
+					</li>
 				</ul>
 			</li>
 		</ul>
@@ -549,6 +554,11 @@ If you have your access token you can get information about one location
 					<li><b>foursquare</b>: (Object)
 						<ul>
 							<li><b>venueId</b>: (String)</li>
+							<li><b>link</b>: (String)</li>
+						</ul>
+					</li>
+					<li><b>bing</b>: (Object)
+						<ul>
 							<li><b>link</b>: (String)</li>
 						</ul>
 					</li>
