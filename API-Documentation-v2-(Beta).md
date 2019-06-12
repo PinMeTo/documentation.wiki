@@ -1,4 +1,3 @@
-# API Documentation v2 (Beta)
 This product is currently in beta. Please be advised that changes may take place without warning.
 
 Contact customer support for early access.
