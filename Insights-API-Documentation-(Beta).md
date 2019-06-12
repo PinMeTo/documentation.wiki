@@ -5,7 +5,7 @@ PinMeTo API uses GraphQL to perform queries about your insights.
 Contact customer support for early access.*
 
 ### Authorization
-Obtain an API access token as documented in API v1 documentation.
+Obtain an API access token as documented in API Documentation.
 
 ### GraphiQL GUI
 Endpoint: `/v2/<<account_id>>?access_token=<<access_token>>`
