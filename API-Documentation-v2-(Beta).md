@@ -1,9 +1,8 @@
-This product is currently in beta. Please be advised that changes may take place without warning.
-
-Contact customer support for early access.
-
 ## General
 PinMeTo API uses GraphQL to perform queries about your insights.
+
+*This product is currently in beta. Please be advised that changes may take place without warning.
+Contact customer support for early access.*
 
 ### Authorization
 Obtain an API access token as documented in API v1 documentation.
