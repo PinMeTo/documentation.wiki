@@ -15,6 +15,10 @@ ie. *YYYY-MM-DDTHH:mm:ss.sssZ*
   - When setting closed dates (`isClosed: true`) an entry is needed for each day that is closed.
   - Cannot last longer than 24 hours, must end at latest 1159.
 
+## Recommendations
+* A accesstoken is valid for 1 hour so _do_ cache it
+* When using this api to build a storelocator _do_ cache the result on your webserver and avoid calling `/locations` for every search
+
 ## Rate limit
 You are allowed to do 3600 request/hour. In the header from each response you get information about your
 ratelimit
