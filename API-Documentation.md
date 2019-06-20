@@ -1,7 +1,7 @@
 ## General
 PinMeTo API v1 is JSON API for get and update information about your locations.  
 
-#### Login into Places Manager to get these keys:  
+#### Login into Listings to get these keys:  
 
 - AccountId, `<<account_id>>`
 - App id, `<<app_id>>`
