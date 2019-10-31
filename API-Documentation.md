@@ -196,6 +196,7 @@ If you have your access token you can get information about all your locations.
 					</li>
 				</ul>
 			</li>
+			<li><b>wifiSsid</b>: (String)</li>
 		</ul>
 	</li>
 </ul>
@@ -322,10 +323,11 @@ If you have your access token you can get information about all your locations.
         "foursquare": {
           "venueId": "5263ffd511d2505034dc70ac",
           "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
-        }
+        },
+        "wifiSsid": "pinmeto"
       },
 		...
-		{
+      {
         "name": "Name of location",
         "storeId": "store-id",
         "shortDescription": "The location marketing platform for chain businesses.",
@@ -440,7 +442,8 @@ If you have your access token you can get information about all your locations.
             "venueId": "5263ffd511d2505034dc70ac",
             "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
           }
-        }
+        },
+        "wifiSsid": "pinmeto"
       }
     ],
     "paging": {
@@ -568,6 +571,7 @@ If you have your access token you can get information about one location
 					</li>
 				</ul>
 			</li>
+			<li><b>wifiSsid</b>: (String)</li>
 		</ul>
 	</li>
 </ul>
@@ -693,7 +697,8 @@ If you have your access token you can get information about one location
         "venueId": "5263ffd511d2505034dc70ac",
         "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
       }
-    }
+    },
+    "wifiSsid": "pinmeto"
   }
 }
 ```
@@ -784,6 +789,7 @@ Note that the name of a location is no longer possible to update using the api. 
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
+	<li><b>wifiSsid</b>: (String)</li>
 </ul>
 
 ##### Example of PUT request with access_token in Authorization-header
@@ -931,6 +937,7 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
+	<li><b>wifiSssid</b>: (String, max length 32)</li>
 </ul>
 
 ##### Example of POST with token in Authorization-header
