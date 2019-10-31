@@ -937,7 +937,7 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
-	<li><b>wifiSssid</b>: (String, max length 32)</li>
+	<li><b>wifiSsid</b>: (String, max length 32)</li>
 </ul>
 
 ##### Example of POST with token in Authorization-header
