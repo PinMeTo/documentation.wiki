@@ -196,7 +196,7 @@ If you have your access token you can get information about all your locations.
 					</li>
 				</ul>
 			</li>
-			<li><b>wifiSsid</b>: (String)</li>
+			<li><b>wifiSsid</b>: (String, max length 32)</li>
 		</ul>
 	</li>
 </ul>
@@ -571,7 +571,7 @@ If you have your access token you can get information about one location
 					</li>
 				</ul>
 			</li>
-			<li><b>wifiSsid</b>: (String)</li>
+			<li><b>wifiSsid</b>: (String, max length 32)</li>
 		</ul>
 	</li>
 </ul>
