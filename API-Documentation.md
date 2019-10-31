@@ -789,7 +789,7 @@ Note that the name of a location is no longer possible to update using the api. 
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
-	<li><b>wifiSsid</b>: (String)</li>
+	<li><b>wifiSsid</b>: (String, max length 32)</li>
 </ul>
 
 ##### Example of PUT request with access_token in Authorization-header
