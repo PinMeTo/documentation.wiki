@@ -1,10 +1,7 @@
 # Access tokens
-**A token is valid for 1 hour.**
-
-## Obtain a token
-
 **The access_token expires after 1 hour**
 
+## Obtain a token
 
 To obtain a token you POST to `https://api.pinmeto.com/oauth/token`. You need to include your
 credentials in the Authorization header (`"Basic " + '<<app id>>:<<app secret>>'`), make sure to concatenate and then base64 encode the app_id:app_secret. Pass
