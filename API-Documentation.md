@@ -36,7 +36,7 @@ HEADER
 ```
 
 ## Access Token
-[Documented here](wiki/Api-access-token)
+[Documented here](Api-access-token)
 
 
 ## Fetch all locations
