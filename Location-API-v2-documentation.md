@@ -6,9 +6,9 @@
 
 ### Pending Changes
 
-When a locaiton is updated changes to address and location (lat/lon) are put in a pending change state and needs to be reviewed in Listings.
+When a location is updated changes to address and location (lat/lon) are put in a pending change state and needs to be reviewed in Listings.
 
-The data returned under `address` and `location` is the values that are presented on the location details in listings, values yet to be applied are returned under the `pendingChanges` node. A change can eiter be applied or ignored in listings depending on the quality of the data sent.
+The data returned under `address` and `location` is the values that are presented on the location details in listings, values yet to be applied are returned under the `pendingChanges` node. A change can either be applied or ignored in listings depending on the quality of the data sent.
 
 ## General
 PinMeTo API v2 is JSON API for get and update information about your locations.
@@ -28,7 +28,7 @@ ie. *YYYY-MM-DDTHH:mm:ss.sssZ*
   - Cannot last longer than 24 hours, must end at latest 1159.
 
 ## Recommendations
-* A accesstoken is valid for 1 hour so _do_ cache it
+* An accesstoken is valid for 1 hour so _do_ cache it
 * When using this api to build a storelocator _do_ cache the result on your webserver and avoid calling `/locations` for every search
 
 ## Rate limit
