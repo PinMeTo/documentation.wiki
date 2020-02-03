@@ -10,6 +10,9 @@ When a location is updated changes to address and location (lat/lon) are put in 
 
 The data returned under `address` and `location` is the values that are presented on the location details in listings, values yet to be applied are returned under the `pendingChanges` node. A change can either be applied or ignored in listings depending on the quality of the data sent.
 
+### Special Open Hours
+`startDate` and `endDate` are now named `start` and `end`, the format has changed to be *YYYY-MM-DD*
+
 ## General
 PinMeTo API v2 is JSON API for get and update information about your locations.
 
@@ -22,8 +25,8 @@ PinMeTo API v2 is JSON API for get and update information about your locations.
 #### Field encoding notes:
 
 - OpeningDate: formatted YYYY-MM-DD
-- SpecialOpenHours: use [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) formatting of strings
-ie. *YYYY-MM-DDTHH:mm:ss.sssZ*
+- SpecialOpenHours: use [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) formatting of date strings
+ie. *YYYY-MM-DD*
   - When setting closed dates (`isClosed: true`) an entry is needed for each day that is closed.
   - Cannot last longer than 24 hours, must end at latest 1159.
 
@@ -142,8 +145,8 @@ If you have your access token you can get information about all your locations.
 				(Array)
 				<ul>
 					<li><b>label</b>: (String)</li>
-					<li><b>startDate</b>: (ISO Date string)</li>
-					<li><b>endDate</b>: (ISO Date string)</li>
+					<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
+					<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
 					<li><b>openTime</b>: (String)</li>
 					<li><b>endTime</b>: (String)</li>
 					<li><b>isClosed</b>: (Boolean)</li>
@@ -287,24 +290,24 @@ If you have your access token you can get information about all your locations.
       },
       "specialOpenHours": [
         {
-          "startDate": "2017-05-28T00:00:00.000Z",
-          "endDate": "2017-05-28T00:00:00.000Z",
+          "start": "2017-05-28",
+          "end": "2017-05-28",
           "openTime": "1000",
           "closeTime": "2000",
           "isClosed": false,
           "label": "Mothers day"
         },
         {
-          "startDate": "2017-07-04T00:00:00.000Z",
-          "endDate": "2017-07-04T00:00:00.000Z",
+          "start": "2017-07-04",
+          "end": "2017-07-04",
           "openTime": "0000",
           "closeTime": "0000",
           "isClosed": true,
           "label": "Independence day"
         },
         {
-          "startDate": "2017-11-24T00:00:00.000Z",
-          "endDate": "2017-11-24T00:00:00.000Z",
+          "start": "2017-11-24",
+          "end": "2017-11-24",
           "openTime": "0000",
           "closeTime": "2400",
           "isClosed": false,
@@ -417,24 +420,24 @@ If you have your access token you can get information about all your locations.
         },
         "specialOpenHours": [
           {
-            "startDate": "2017-05-28T00:00:00.000Z",
-            "endDate": "2017-05-28T00:00:00.000Z",
+            "start": "2017-05-28",
+            "end": "2017-05-28",
             "openTime": "1000",
             "closeTime": "2000",
             "isClosed": false,
             "label": "Mothers day"
           },
           {
-            "startDate": "2017-07-04T00:00:00.000Z",
-            "endDate": "2017-07-04T00:00:00.000Z",
+            "start": "2017-07-04",
+            "end": "2017-07-04",
             "openTime": "0000",
             "closeTime": "0000",
             "isClosed": true,
             "label": "Independence day"
           },
           {
-            "startDate": "2017-11-24T00:00:00.000Z",
-            "endDate": "2017-11-24T00:00:00.000Z",
+            "start": "2017-11-24",
+            "end": "2017-11-24",
             "openTime": "0000",
             "closeTime": "2400",
             "isClosed": false,
@@ -551,8 +554,8 @@ If you have your access token you can get information about one location
 				(Array)
 				<ul>
 					<li><b>label</b>: (String)</li>
-					<li><b>startDate</b>: (ISO Date string)</li>
-					<li><b>endDate</b>: (ISO Date string)</li>
+					<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
+					<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
 					<li><b>openTime</b>: (String)</li>
 					<li><b>endTime</b>: (String)</li>
 					<li><b>isClosed</b>: (Boolean)</li>
@@ -676,24 +679,24 @@ If you have your access token you can get information about one location
     },
     "specialOpenHours": [
       {
-        "startDate": "2017-05-28T00:00:00.000Z",
-        "endDate": "2017-05-28T00:00:00.000Z",
+        "start": "2017-05-28",
+        "end": "2017-05-28",
         "openTime": "1000",
         "closeTime": "2000",
         "isClosed": false,
         "label": "Mothers day"
       },
       {
-        "startDate": "2017-07-04T00:00:00.000Z",
-        "endDate": "2017-07-04T00:00:00.000Z",
+        "start": "2017-07-04",
+        "end": "2017-07-04",
         "openTime": "0000",
         "closeTime": "0000",
         "isClosed": true,
         "label": "Independence day"
       },
       {
-        "startDate": "2017-11-24T00:00:00.000Z",
-        "endDate": "2017-11-24T00:00:00.000Z",
+        "start": "2017-11-24",
+        "end": "2017-11-24",
         "openTime": "0000",
         "closeTime": "2400",
         "isClosed": false,
@@ -801,8 +804,8 @@ Note that the name of a location is no longer possible to update using the api. 
 		(Array)
 		<ul>
 			<li><b>label</b>: (String)</li>
-			<li><b>startDate</b>: (ISO Date string)</li>
-			<li><b>endDate</b>: (ISO Date string)</li>
+			<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
+			<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
 			<li><b>openTime</b>: (String)</li>
 			<li><b>endTime</b>: (String)</li>
 			<li><b>isClosed</b>: (Boolean)</li>
@@ -871,7 +874,7 @@ Body:
 
 #### Curl call to update a location
 
-`curl -X PUT -H "Content-Type: application/x-www-form-urlencoded" -d 'locationDescriptor'='Malmoe' -d 'specialOpenHours'='[{"startDate": "2018-12-31","endDate":"2018-12-31","openTime":"1100", "closeTime": "1500", "isClosed": false, "label":"New Years Eve"}]' https://api.pinmeto.com/v2/<<account_id>>/locations/YOUR_STORE_ID/?access_token=YOUR_ACCESS_TOKEN`
+`curl -X PUT -H "Content-Type: application/x-www-form-urlencoded" -d 'locationDescriptor'='Malmoe' -d 'specialOpenHours'='[{"start": "2018-12-31","end":"2018-12-31","openTime":"1100", "closeTime": "1500", "isClosed": false, "label":"New Years Eve"}]' https://api.pinmeto.com/v2/<<account_id>>/locations/YOUR_STORE_ID/?access_token=YOUR_ACCESS_TOKEN`
 
 
 
@@ -953,8 +956,8 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 		(Array)
 		<ul>
 			<li><b>label</b>: (String)</li>
-			<li><b>startDate</b>: (ISO Date string)</li>
-			<li><b>endDate</b>: (ISO Date string)</li>
+			<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
+			<li><b>end</b>: (ISO Date strin, YYYY-MM-DD)</li>
 			<li><b>openTime</b>: (String)</li>
 			<li><b>endTime</b>: (String)</li>
 			<li><b>isClosed</b>: (Boolean)</li>
