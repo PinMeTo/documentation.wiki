@@ -443,7 +443,7 @@ If you have your access token you can get information about one location
 		<ul>
                         <li><b>name</b>: (String)</li>
 			<li><b>googleName</b>: (String)</li>
-	                <li><b>facebookName</b>: (String)</li-->
+	                <li><b>facebookName</b>: (String)</li>
 			<li><b>storeId</b>: (String)</li>
 			<li><b>shortDescription</b>: (String, max length 240)</li>
 			<li><b>longDescription</b>: (String, max length 750)</li>
@@ -688,8 +688,8 @@ Note that the name of a location is no longer possible to update using the api. 
 ##### Properties to update
 
 <ul>
-	<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
-	<li ng-show="customFacebookName"><b>facebookName</b>: (String)</li-->
+	<li><b>googleName</b>: (String)</li>
+	<li><b>facebookName</b>: (String)</li>
 	<li><b>shortDescription</b>: (String, max length 240)</li>
 	<li><b>longDescription</b>: (String, max length 750)</li>
 	<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
