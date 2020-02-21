@@ -442,8 +442,6 @@ If you have your access token you can get information about one location
 		<b>data</b>: (Object)
 		<ul>
                         <li><b>name</b>: (String)</li>
-                        <li><b>name</b>: (String)</li>
-			<li><b>name</b>: (String)</li>
 			<li><b>googleName</b>: (String)</li>
 	                <li><b>facebookName</b>: (String)</li-->
 			<li><b>storeId</b>: (String)</li>
