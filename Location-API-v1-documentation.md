@@ -441,9 +441,11 @@ If you have your access token you can get information about one location
 	<li>
 		<b>data</b>: (Object)
 		<ul>
+                        <li><b>name</b>: (String)</li>
+                        <li><b>name</b>: (String)</li>
 			<li><b>name</b>: (String)</li>
-			<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
-	<li ng-show="customFacebookName"><b>facebookName</b>: (String)</li-->
+			<li><b>googleName</b>: (String)</li>
+	                <li><b>facebookName</b>: (String)</li-->
 			<li><b>storeId</b>: (String)</li>
 			<li><b>shortDescription</b>: (String, max length 240)</li>
 			<li><b>longDescription</b>: (String, max length 750)</li>
