@@ -1,4 +1,8 @@
 ## General
+
+**Depricated as of 2020-04-27**
+
+
 PinMeTo API v1 is JSON API for get and update information about your locations.  
 
 #### Login into Listings to get these keys:  
