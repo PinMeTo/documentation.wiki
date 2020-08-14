@@ -180,6 +180,8 @@ If you have your access token you can get information about all your locations.
 					</li>
 				</ul>
 			</li>
+			<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+			<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 			<li><b>wifiSsid</b>: (String, max length 32)</li>
       <li>
         <b>pendingChanges</b>: (Object)
@@ -457,7 +459,9 @@ If you have your access token you can get information about all your locations.
             "venueId": "5263ffd511d2505034dc70ac",
             "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
           }
-        },
+		},
+		"googleName": "custom google name",
+		"facebookName": "custom fb name",
         "wifiSsid": "pinmeto"
       }
     ],
@@ -588,6 +592,8 @@ If you have your access token you can get information about one location
 					</li>
 				</ul>
 			</li>
+			<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+			<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 			<li><b>wifiSsid</b>: (String, max length 32)</li>
 		</ul>
 	</li>
@@ -716,7 +722,9 @@ If you have your access token you can get information about one location
         "venueId": "5263ffd511d2505034dc70ac",
         "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
       }
-    },
+	},
+	"googleName": "custom google name",
+	"facebookName": "custom fb name",
     "wifiSsid": "pinmeto"
   }
 }
@@ -811,6 +819,8 @@ Note that the name of a location is no longer possible to update using the api. 
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
+	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+	<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 	<li><b>wifiSsid</b>: (String, max length 32)</li>
 </ul>
 
@@ -963,6 +973,8 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
+	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+	<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 	<li><b>wifiSsid</b>: (String, max length 32)</li>
 </ul>
 
@@ -1022,7 +1034,6 @@ Body:
 	}
 }
 ```
-
 
 #### Curl call to create a location:
 
