@@ -1,9 +1,14 @@
 ## General
 
-**Depricated as of 2020-04-27**
+**Deprecated as of 2020-04-27**
 
+Documentation for version 2 of the api is [here](https://github.com/PinMeTo/documentation/wiki/Location-API-v2-documentation).
 
-PinMeTo API v1 is JSON API for get and update information about your locations.  
+<br />
+<br />
+<br />
+
+### PinMeTo API v1 is JSON API for get and update information about your locations.  
 
 #### Login into Listings to get these keys:  
 
@@ -169,6 +174,8 @@ If you have your access token you can get information about all your locations.
 					</li>
 				</ul>
 			</li>
+			<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+			<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 			<li><b>wifiSsid</b>: (String, max length 32)</li>
 		</ul>
 	</li>
@@ -415,7 +422,9 @@ If you have your access token you can get information about all your locations.
             "venueId": "5263ffd511d2505034dc70ac",
             "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
           }
-        },
+		},
+		"googleName": "name",
+		"facebookName": "name",
         "wifiSsid": "pinmeto"
       }
     ],
@@ -544,6 +553,8 @@ If you have your access token you can get information about one location
 					</li>
 				</ul>
 			</li>
+			<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+			<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 			<li><b>wifiSsid</b>: (String, max length 32)</li>
 		</ul>
 	</li>
@@ -670,7 +681,9 @@ If you have your access token you can get information about one location
         "venueId": "5263ffd511d2505034dc70ac",
         "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
       }
-    },
+	},
+	"googleName": "name",
+	"facebookName": "name",
     "wifiSsid": "pinmeto"
   }
 }
@@ -762,6 +775,8 @@ Note that the name of a location is no longer possible to update using the api. 
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
+	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+	<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 	<li><b>wifiSsid</b>: (String, max length 32)</li>
 </ul>
 
@@ -910,6 +925,8 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
+	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
+	<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 	<li><b>wifiSsid</b>: (String, max length 32)</li>
 </ul>
 
