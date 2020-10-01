@@ -198,25 +198,25 @@ If you have your access token you can get information about all your locations.
 				</ul>
 			</li>
 			<li><b>wifiSsid</b>: (String, max length 32)</li>
-      <li>
-        <b>pendingChanges</b>: (Object)
-        <ul>
-          <li><b>address</b>: (Object)
-            <ul>
-              <li><b>street</b>: (String)</li>
-              <li><b>zip</b>: (String)</li>
-              <li><b>city</b>: (String)</li>
-              <li><b>country</b>: (String)</li>
-            </ul>
-          </li>
-          <li><b>location</b> : (Object)
-            <ul>
-              <li><b>lat</b>: (Number)</li>
-              <li><b>lon</b>: (Number)</li>
-            </ul>
-          </li>
-        </ul>
-      </li>
+			<li>
+				<b>pendingChanges</b>: (Object)
+				<ul>
+				<li><b>address</b>: (Object)
+					<ul>
+					<li><b>street</b>: (String)</li>
+					<li><b>zip</b>: (String)</li>
+					<li><b>city</b>: (String)</li>
+					<li><b>country</b>: (String)</li>
+					</ul>
+				</li>
+				<li><b>location</b> : (Object)
+					<ul>
+					<li><b>lat</b>: (Number)</li>
+					<li><b>lon</b>: (Number)</li>
+					</ul>
+				</li>
+				</ul>
+			</li>
 		</ul>
 	</li>
 </ul>
@@ -345,7 +345,15 @@ If you have your access token you can get information about all your locations.
           "venueId": "5263ffd511d2505034dc70ac",
           "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
         },
-        "wifiSsid": "pinmeto",
+		"wifiSsid": "pinmeto",
+        "google": {
+            "profileImage": "https://lh3.googleusercontent.com/lCki9MaIOKvhpvwBh_AExUE3_liYXv-8vyr2RH4EPrkSt90__vZImAKkzllwq85JV3PZtUxl8dWivdc7=s0",
+            "coverImage": "https://lh3.googleusercontent.com/FrmkuiTtzLt8LbiPHHcoJlJtK1Ab21YahnQKRjs-5Nd7cv_yRwigjodcWy59xNE_frU-9dqT90e5WuWd=s0"
+        },
+        "facebook": {
+            "profileImage": "https://scontent-arn2-1.xx.fbcdn.net/v/t1.0-1/p720x720/78063569_2439243212994541_4444163125444345856_o.jpg?_nc_cat=103&_nc_sid=0c64ff&_nc_ohc=empRK1Pb1KoAX900cWE&_nc_ht=scontent-arn2-1.xx&tp=6&oh=76e3097e2e0b63b528bc355b9ea07083&oe=5F9BB09B",
+            "coverImage": "https://scontent-arn2-2.xx.fbcdn.net/v/t1.0-9/s720x720/103323620_2607531456165715_1759303419147657987_o.jpg?_nc_cat=100&_nc_sid=dd9801&_nc_ohc=ZfPnPPzbMUEAX-sbjis&_nc_ht=scontent-arn2-2.xx&tp=7&oh=0b2ae55c8118bf0ecdd4839677e1528b&oe=5F9A4ADA"
+        },		
         "pendingChanges": {
           "address": {
             "street": "Adelgatan 11"
@@ -484,7 +492,7 @@ If you have your access token you can get information about all your locations.
         "facebook": {
             "profileImage": "https://scontent-arn2-1.xx.fbcdn.net/v/t1.0-1/p720x720/78063569_2439243212994541_4444163125444345856_o.jpg?_nc_cat=103&_nc_sid=0c64ff&_nc_ohc=empRK1Pb1KoAX900cWE&_nc_ht=scontent-arn2-1.xx&tp=6&oh=76e3097e2e0b63b528bc355b9ea07083&oe=5F9BB09B",
             "coverImage": "https://scontent-arn2-2.xx.fbcdn.net/v/t1.0-9/s720x720/103323620_2607531456165715_1759303419147657987_o.jpg?_nc_cat=100&_nc_sid=dd9801&_nc_ohc=ZfPnPPzbMUEAX-sbjis&_nc_ht=scontent-arn2-2.xx&tp=7&oh=0b2ae55c8118bf0ecdd4839677e1528b&oe=5F9A4ADA"
-        }
+        },
         "wifiSsid": "pinmeto"
       }
     ],
@@ -630,6 +638,25 @@ If you have your access token you can get information about one location
 				</ul>
 			</li>
 			<li><b>wifiSsid</b>: (String, max length 32)</li>
+			<li>
+				<b>pendingChanges</b>: (Object)
+				<ul>
+				<li><b>address</b>: (Object)
+					<ul>
+					<li><b>street</b>: (String)</li>
+					<li><b>zip</b>: (String)</li>
+					<li><b>city</b>: (String)</li>
+					<li><b>country</b>: (String)</li>
+					</ul>
+				</li>
+				<li><b>location</b> : (Object)
+					<ul>
+					<li><b>lat</b>: (Number)</li>
+					<li><b>lon</b>: (Number)</li>
+					</ul>
+				</li>
+				</ul>
+			</li>
 		</ul>
 	</li>
 </ul>
@@ -756,19 +783,28 @@ If you have your access token you can get information about one location
       "foursquare": {
         "venueId": "5263ffd511d2505034dc70ac",
         "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
-	  },
+      },
     },
     "googleName": "custom google name",
     "facebookName": "custom fb name",
     "google": {
         "profileImage": "https://lh3.googleusercontent.com/lCki9MaIOKvhpvwBh_AExUE3_liYXv-8vyr2RH4EPrkSt90__vZImAKkzllwq85JV3PZtUxl8dWivdc7=s0",
         "coverImage": "https://lh3.googleusercontent.com/FrmkuiTtzLt8LbiPHHcoJlJtK1Ab21YahnQKRjs-5Nd7cv_yRwigjodcWy59xNE_frU-9dqT90e5WuWd=s0"
-   	},
+    },
     "facebook": {
         "profileImage": "https://scontent-arn2-1.xx.fbcdn.net/v/t1.0-1/p720x720/78063569_2439243212994541_4444163125444345856_o.jpg?_nc_cat=103&_nc_sid=0c64ff&_nc_ohc=empRK1Pb1KoAX900cWE&_nc_ht=scontent-arn2-1.xx&tp=6&oh=76e3097e2e0b63b528bc355b9ea07083&oe=5F9BB09B",
         "coverImage": "https://scontent-arn2-2.xx.fbcdn.net/v/t1.0-9/s720x720/103323620_2607531456165715_1759303419147657987_o.jpg?_nc_cat=100&_nc_sid=dd9801&_nc_ohc=ZfPnPPzbMUEAX-sbjis&_nc_ht=scontent-arn2-2.xx&tp=7&oh=0b2ae55c8118bf0ecdd4839677e1528b&oe=5F9A4ADA"
     }
-    "wifiSsid": "pinmeto"
+    "wifiSsid": "pinmeto",
+    "pendingChanges": {
+        "address": {
+            "street": "Adelgatan 11"
+        },
+        "location": {
+            "lon": 13.00093,
+            "lat": 55.60736
+        }
+    }
   }
 }
 ```
