@@ -106,6 +106,7 @@ If you have your access token you can get information about all your locations.
 				</ul>
 			</li>
 			<li><b>permanentlyClosed</b>: (Boolean)</li>
+      <li><b>temporarilyClosedUntil</b>: (ISO Date string, YYYY-MM-DD)</li>
 			<li><b>isAlwaysOpen<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.isAlwaysOpen}}"></sup></b>:
 				(Boolean)</li>
 			<li><b>locationDescriptor</b>: (String)</li>
@@ -532,6 +533,7 @@ If you have your access token you can get information about one location
 				</ul>
 			</li>
 			<li><b>permanentlyClosed</b>: (Boolean)</li>
+      <li><b>temporarilyClosedUntil</b>: (ISO Date string, YYYY-MM-DD)</li>
 			<li><b>isAlwaysOpen<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.isAlwaysOpen}}"></sup></b>:
 				(Boolean)</li>
 			<li><b>locationDescriptor</b>: (String)</li>
@@ -656,6 +658,7 @@ If you have your access token you can get information about one location
       "homepage": "http://www.pinmeto.com/"
     },
     "permanentlyClosed": false,
+    "temporarilyClosedUntil": "2020-10-30",
     "isAlwaysOpen": false,
     "address": {
       "street": "testgatan 2",
@@ -824,6 +827,7 @@ Note that the name of a location is no longer possible to update using the api. 
 		</ul>
 	</li>
 	<li><b>permanentlyClosed</b>: (Boolean)</li>
+  <li><b>temporarilyClosedUntil</b>: (ISO Date string, YYYY-MM-DD)</li>
 	<li><b>isAlwaysOpen<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.isAlwaysOpen}}"></sup></b>:
 		(Boolean)</li>
 	<li><b>locationDescriptor</b>: (String)</li>
@@ -978,6 +982,7 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 		</ul>
 	</li>
 	<li><b>permanentlyClosed</b>: (Boolean)</li>
+  <li><b>temporarilyClosedUntil</b>: (ISO Date string, YYYY-MM-DD)</li>
 	<li><b>isAlwaysOpen<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.isAlwaysOpen}}"></sup></b>:
 		(Boolean)</li>
 	<li><b>locationDescriptor</b>: (String)</li>
