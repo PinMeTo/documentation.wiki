@@ -175,12 +175,6 @@ If you have your access token you can get information about all your locations.
 							<li><b>coverImage</b>: (String)</li>
 						</ul>
 					</li>
-					<li><b>foursquare</b>: (Object)
-						<ul>
-							<li><b>venueId</b>: (String)</li>
-							<li><b>link</b>: (String)</li>
-						</ul>
-					</li>
 					<li><b>bing</b>: (Object)
 						<ul>
 							<li><b>link</b>: (String)</li>
@@ -338,10 +332,6 @@ If you have your access token you can get information about all your locations.
           "profileImage": "https://lh3.googleusercontent.com/lCki9MaIOKvhpvwBh_AExUE3_liYXv-8vyr2RH4EPrkSt90__vZImAKkzllwq85JV3PZtUxl8dWivdc7=s0",
           "coverImage": "https://lh3.googleusercontent.com/FrmkuiTtzLt8LbiPHHcoJlJtK1Ab21YahnQKRjs-5Nd7cv_yRwigjodcWy59xNE_frU-9dqT90e5WuWd=s0"
         },
-        "foursquare": {
-          "venueId": "5263ffd511d2505034dc70ac",
-          "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
-        },
 		"wifiSsid": "pinmeto",
         "pendingChanges": {
           "address": {
@@ -472,11 +462,6 @@ If you have your access token you can get information about all your locations.
             "profileImage": "https://lh3.googleusercontent.com/lCki9MaIOKvhpvwBh_AExUE3_liYXv-8vyr2RH4EPrkSt90__vZImAKkzllwq85JV3PZtUxl8dWivdc7=s0",
             "coverImage": "https://lh3.googleusercontent.com/FrmkuiTtzLt8LbiPHHcoJlJtK1Ab21YahnQKRjs-5Nd7cv_yRwigjodcWy59xNE_frU-9dqT90e5WuWd=s0"
           },
-          "foursquare": {
-            "venueId": "5263ffd511d2505034dc70ac",
-			"link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
-		  }
-		},
         "googleName": "custom google name",
         "facebookName": "custom fb name",
         "wifiSsid": "pinmeto"
@@ -600,12 +585,6 @@ If you have your access token you can get information about one location
 							<li><b>newReviewUrl</b>: (String)</li>
 							<li><b>profileImage</b>: (String)</li>
 							<li><b>coverImage</b>: (String)</li>
-						</ul>
-					</li>
-					<li><b>foursquare</b>: (Object)
-						<ul>
-							<li><b>venueId</b>: (String)</li>
-							<li><b>link</b>: (String)</li>
 						</ul>
 					</li>
 					<li><b>bing</b>: (Object)
@@ -765,10 +744,6 @@ If you have your access token you can get information about one location
 		"newReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJF9eIJ12dX0YRogcSnTh1G6s",
 		"profileImage": "https://lh3.googleusercontent.com/lCki9MaIOKvhpvwBh_AExUE3_liYXv-8vyr2RH4EPrkSt90__vZImAKkzllwq85JV3PZtUxl8dWivdc7=s0",
 		"coverImage": "https://lh3.googleusercontent.com/FrmkuiTtzLt8LbiPHHcoJlJtK1Ab21YahnQKRjs-5Nd7cv_yRwigjodcWy59xNE_frU-9dqT90e5WuWd=s0"
-      },
-      "foursquare": {
-        "venueId": "5263ffd511d2505034dc70ac",
-        "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
       },
     },
     "googleName": "custom google name",
