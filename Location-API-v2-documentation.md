@@ -333,14 +333,14 @@ If you have your access token you can get information about all your locations.
           "coverImage": "https://lh3.googleusercontent.com/FrmkuiTtzLt8LbiPHHcoJlJtK1Ab21YahnQKRjs-5Nd7cv_yRwigjodcWy59xNE_frU-9dqT90e5WuWd=s0"
         },
 	"wifiSsid": "pinmeto",
-          "pendingChanges": {
-            "address": {
-              "street": "Adelgatan 11"
-            },
-          "location": {
-            "lon": 13.00093,
-            "lat": 55.60736
-          }
+        "pendingChanges": {
+          "address": {
+            "street": "Adelgatan 11"
+          },
+        "location": {
+          "lon": 13.00093,
+          "lat": 55.60736
+         }
         }
       },
 		...
