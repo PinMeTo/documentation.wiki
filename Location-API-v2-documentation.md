@@ -16,6 +16,9 @@ The data returned under `address` and `location` is the values that are presente
 ### Images
 Links to cover and profile images on facebook & google.
 
+### Foursquare
+Foursquare and Factual are merged. `Foursquare` is removed from `network` since Foursquare will no longer allow API access.
+
 ## General
 PinMeTo API v2 is JSON API for get and update information about your locations.
 
