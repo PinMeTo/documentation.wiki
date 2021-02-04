@@ -161,12 +161,6 @@ If you have your access token you can get information about all your locations.
 							<li><b>newReviewUrl</b>: (String)</li>
 						</ul>
 					</li>
-					<li><b>foursquare</b>: (Object)
-						<ul>
-							<li><b>venueId</b>: (String)</li>
-							<li><b>link</b>: (String)</li>
-						</ul>
-					</li>
 					<li><b>bing</b>: (Object)
 						<ul>
 							<li><b>link</b>: (String)</li>
@@ -300,10 +294,6 @@ If you have your access token you can get information about all your locations.
           "link": "https://maps.google.com/?cid=8066625813127204635",
           "newReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJF9eIJ12dX0YRogcSnTh1G6s"
         },
-        "foursquare": {
-          "venueId": "5263ffd511d2505034dc70ac",
-          "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
-        },
         "wifiSsid": "pinmeto"
       },
 		...
@@ -418,13 +408,9 @@ If you have your access token you can get information about all your locations.
             "placeId": "ChIJpbpzuV6hU0YRG49xL3Bp8m8",
             "link": "https://maps.google.com/?cid=8066625813127204635"
           },
-          "foursquare": {
-            "venueId": "5263ffd511d2505034dc70ac",
-            "link": "https://foursquare.com/v/5263ffd511d2505034dc70ac"
-          }
-		},
-		"googleName": "name",
-		"facebookName": "name",
+	},
+	"googleName": "name",
+	"facebookName": "name",
         "wifiSsid": "pinmeto"
       }
     ],
