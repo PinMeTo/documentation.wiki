@@ -19,7 +19,7 @@ Same token can be used for all apis, depends on setup in listings.
 [Documented here](Location-API-v2-documentation)
 
 ## Version 1
-**Depricated**  
+**Deprecated**  
 [Documented here](Location-API-v1-documentation)
 
 # Insights Api
