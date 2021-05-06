@@ -2,6 +2,7 @@
 ## Changes from v1
 
 ### Description
+
 `shortDescription` and `longDescription` has been moved to a `description` node and renamed to `short` and `long`.
 
 ### Pending Changes
@@ -11,24 +12,28 @@ When a location is updated changes to address and location (lat/lon) are put in 
 The data returned under `address` and `location` is the values that are presented on the location details in listings, values yet to be applied are returned under the `pendingChanges` node. A change can either be applied or ignored in listings depending on the quality of the data sent.
 
 ### Special Open Hours
+
 `startDate` and `endDate` are now named `start` and `end`, the format has changed to be *YYYY-MM-DD*
 
 ### Images
+
 Links to cover and profile images on facebook & google.
 
 ### Foursquare
+
 Foursquare and Factual have merged. `Foursquare` is removed from `network` since Foursquare no longer has a 2-way API.
 
-## General
+# General
+
 PinMeTo API v2 is JSON API for get and update information about your locations.
 
-#### Login into Listings to get these keys:
+## Login into Listings to get these keys:
 
 - AccountId, `<<account_id>>`
 - App id, `<<app_id>>`
 - App Secret, `<<app_secret>>`
 
-#### Field encoding notes:
+## Field encoding notes
 
 - OpeningDate: formatted YYYY-MM-DD
 - SpecialOpenHours: use [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) formatting of date strings
@@ -37,14 +42,16 @@ ie. *YYYY-MM-DD*
   - Cannot last longer than 24 hours, must end at latest 1159.
 
 ## Recommendations
-* An accesstoken is valid for 1 hour so _do_ cache it
-* When using this api to build a storelocator _do_ cache the result on your webserver and avoid calling `/locations` for every search
+
+- An accesstoken is valid for 1 hour so _do_ cache it
+- When using this api to build a storelocator _do_ cache the result on your webserver and avoid calling `/locations` for every search
 
 ## Rate limit
+
 You are allowed to do 3600 request/hour. In the header from each response you get information about your
 ratelimit
 
-##### Example of ratelimit in header
+### Example of ratelimit in header
 
 ```
 HEADER
@@ -57,10 +64,17 @@ HEADER
 ```
 
 ## Access Token
+
 [Documented here](Api-access-token)
 
+## Custom Data
+
+If the account have custom data enabled you can get, set and update that data
+
 ## Fetch all locations
+
 If you have your access token you can get information about all your locations.
+
 ### Endpoint `/v2/<<account_id>>/locations`
 
 `https://api.pinmeto.com/v2/<<account_id>>/locations?access_token=YOUR_ACCESS_TOKEN`
@@ -72,7 +86,7 @@ If you have your access token you can get information about all your locations.
 - **next** = (String) Id of starting point to next page
 - **before** = (String) Id of starting point to previous page
 
-##### Result
+#### Result
 
 <ul>
 	<li><b>paging</b>: (Object)
@@ -86,12 +100,12 @@ If you have your access token you can get information about all your locations.
 		<ul>
 			<li><b>name</b>: (String)</li>
 			<li><b>storeId</b>: (String)</li>
-      <li><b>description</b>: (Object)
-        <ul>
-			    <li><b>short</b>: (String, max length 240)</li>
-			    <li><b>long</b>: (String, max length 750)</li>
-        </ul>
-      </li>
+			<li><b>description</b>: (Object)
+				<ul>
+					<li><b>short</b>: (String, max length 240)</li>
+					<li><b>long</b>: (String, max length 750)</li>
+				</ul>
+			</li>
 			<li><b>openingDate</b>: (String)</li>
 			<li><b>contact</b>: (Object)
 				<ul>
@@ -109,7 +123,7 @@ If you have your access token you can get information about all your locations.
 				</ul>
 			</li>
 			<li><b>permanentlyClosed</b>: (Boolean)</li>
-      <li><b>temporarilyClosedUntil</b>: (ISO Date string, YYYY-MM-DD)</li>
+			<li><b>temporarilyClosedUntil</b>: (ISO Date string, YYYY-MM-DD)</li>
 			<li><b>isAlwaysOpen<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.isAlwaysOpen}}"></sup></b>:
 				(Boolean)</li>
 			<li><b>locationDescriptor</b>: (String)</li>
@@ -207,11 +221,12 @@ If you have your access token you can get information about all your locations.
 				</li>
 				</ul>
 			</li>
+			<li><b>customData</b>: (Object, depends on your custom data definition)</li>
 		</ul>
 	</li>
 </ul>
 
-##### Example result
+#### Example result
 
 ```Javascript
 {
@@ -335,7 +350,7 @@ If you have your access token you can get information about all your locations.
           "profileImage": "https://lh3.googleusercontent.com/lCki9MaIOKvhpvwBh_AExUE3_liYXv-8vyr2RH4EPrkSt90__vZImAKkzllwq85JV3PZtUxl8dWivdc7=s0",
           "coverImage": "https://lh3.googleusercontent.com/FrmkuiTtzLt8LbiPHHcoJlJtK1Ab21YahnQKRjs-5Nd7cv_yRwigjodcWy59xNE_frU-9dqT90e5WuWd=s0"
         },
-	"wifiSsid": "pinmeto",
+    "wifiSsid": "pinmeto",
         "pendingChanges": {
           "address": {
             "street": "Adelgatan 11"
@@ -346,7 +361,7 @@ If you have your access token you can get information about all your locations.
          }
         }
       },
-		...
+        ...
       {
         "name": "Name of location",
         "storeId": "store-id",
@@ -471,27 +486,30 @@ If you have your access token you can get information about all your locations.
       }
     ],
     "paging": {
-	before: "https://api.pinmeto.com/v2/pinmeto/locations?before=569649b49c5ec8685e11175e"
-	next: "https://api.pinmeto.com/v2/pinmeto/locations?next=569652a91151474860f5e173"
+        before: "https://api.pinmeto.com/v2/pinmeto/locations?before=569649b49c5ec8685e11175e"
+        next: "https://api.pinmeto.com/v2/pinmeto/locations?next=569652a91151474860f5e173"
     }
   }
 ```
 
-
 #### Curl call to get all locations
+
 `curl -X GET https://api.pinmeto.com/v2/<<account_id>>/locations/?access_token=YOUR_ACCESS_TOKEN`
 
 ## Fetch one location
+
 If you have your access token you can get information about one location
+
 #### Endpoint GET: `/v2/<<account_id>>/locations/YOUR_STORE_ID`
 
 `https://api.pinmeto.com/v2/<<account_id>>/locations/YOUR_STORE_ID/?access_token=YOUR_ACCESS_TOKEN`
 
-##### Parameters
+#### Parameters
 
 - **access_token** = (String) your access token to validate your request | **required**
 
-##### Result
+#### Result
+
 <ul>
 	<li>
 		<b>data</b>: (Object)
@@ -617,13 +635,14 @@ If you have your access token you can get information about one location
 					<li><b>lon</b>: (Number)</li>
 					</ul>
 				</li>
+				<li><b>customData</b>: (Object, depends on your custom data definition)</li>
 				</ul>
 			</li>
 		</ul>
 	</li>
 </ul>
 
-##### Example result
+#### Example result
 
 ```Javascript
 {
@@ -778,7 +797,7 @@ Note that the name of a location is no longer possible to update using the api. 
 
 `https://api.pinmeto.com/v2/<<account_id>>/locations/YOUR_STORE_ID `
 
-##### Properties to update
+#### Properties to update
 
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
@@ -858,9 +877,10 @@ Note that the name of a location is no longer possible to update using the api. 
 	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
 	<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 	<li><b>wifiSsid</b>: (String, max length 32)</li>
+	<li><b>customData</b>: (Object, depends on your custom data definition)</li>
 </ul>
 
-##### Example of PUT request with access_token in Authorization-header
+#### Example of PUT request with access_token in Authorization-header
 
 ```
 PUT /v2/<<account_id>>/locations/YOUR_STORE_ID HTTP/1.1
@@ -888,7 +908,7 @@ Body:
 }
 ```
 
-##### Example of PUT request with access_token in the body
+#### Example of PUT request with access_token in the body
 
 ```
 PUT /v2/<<<account_id>>>/locations/YOUR_STORE_ID HTTP/1.1
@@ -932,7 +952,8 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 
 `https://api.pinmeto.com/v2/<<account_id>>/locations`
 
-##### Properties
+#### Properties
+
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String) <b>required</b></li>
 <li ng-show="customFacebookName"><b>facebookName</b>: (String) <b>required</b></li-->
@@ -1013,9 +1034,10 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
 	<li><b>facebookName</b>: (String) - if facebook custom name is enabled</li>
 	<li><b>wifiSsid</b>: (String, max length 32)</li>
+	<li><b>customData</b>: (Object, depends on your custom data definition)</li>
 </ul>
 
-##### Example of POST with token in Authorization-header
+#### Example of POST with token in Authorization-header
 ```
 POST /v2/<<account_id>>/locations HTTP/1.1
 Authorization: 'Bearer 77813e40da005550c53bd8e06fc59e8ae76e2694'
@@ -1043,7 +1065,7 @@ Body:
 }
 ```
 
-##### Example of POST with token in body
+#### Example of POST with token in body
 
 ```
 POST /v2/<<account_id>>/locations HTTP/1.1
