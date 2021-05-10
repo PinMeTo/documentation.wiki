@@ -957,7 +957,7 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String) <b>required</b></li>
 <li ng-show="customFacebookName"><b>facebookName</b>: (String) <b>required</b></li-->
-        <li><b>name</b>: (String) <b>required</b></li>
+        <li><b>name</b>: (String)</li>
 	<li><b>storeId</b>: (String) <b>required</b></li>
 	<li><b>description</b>: (Object)
 		<ul>
