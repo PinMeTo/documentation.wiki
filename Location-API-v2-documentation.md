@@ -35,7 +35,7 @@ PinMeTo API v2 is JSON API for get and update information about your locations.
 
 ## Field encoding notes
 
-- OpeningDate: formatted YYYY-MM-DD
+- OpeningDate, temporarilyClosedUntil: formatted YYYY-MM-DD, to unset send '' or null
 - SpecialOpenHours: use [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) formatting of date strings
 ie. *YYYY-MM-DD*
   - When setting closed dates (`isClosed: true`) an entry is needed for each day that is closed.
