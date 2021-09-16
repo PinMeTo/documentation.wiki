@@ -1107,3 +1107,38 @@ If a querystring parameter `upsert=true` is passed to [Create location](#create-
 #### Endpoint POST: `/v2/<<account_id>>/locations?upsert=true`
 
 `https://api.pinmeto.com/v2/<<account_id>>/locations?upsert=true`
+
+## Error Codes
+
+**Create location:**
+
+400: StoreId must be unique
+
+400: (If validation fails there is a number of validation errors that can be returned)
+
+422: Missing required property, expected "${required}" to be present.
+
+500: Location already exists
+
+
+**Update location:**
+
+400: No properties to update, wrong content-type?
+
+400: (If validation fails there is a number of validation errors that can be returned)
+
+404: No location found
+
+
+**Get locations:**
+
+404: Site not found
+
+
+**Get location:**
+
+404: Location with storeId ${storeId} not found
+
+
+If an error not covered by these messages occurs, a status code of 500 will be returned with the message “An error occurred.”
+
