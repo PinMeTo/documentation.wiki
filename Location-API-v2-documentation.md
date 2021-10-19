@@ -168,8 +168,8 @@ If you have your access token you can get information about all your locations.
 					<li><b>label</b>: (String)</li>
 					<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
 					<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
-					<li><b>openTime</b>: (String)</li>
-					<li><b>endTime</b>: (String)</li>
+					<li><b>openTime</b>: (String, HHMM)</li>
+					<li><b>endTime</b>: (String, HHMM)</li>
 					<li><b>isClosed</b>: (Boolean)</li>
 				</ul>
 			</li>
