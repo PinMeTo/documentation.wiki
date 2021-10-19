@@ -790,7 +790,7 @@ If you have your access token you can get information about one location
 
 
 ## Update a location
-You need to include your access_token in the Authorization header ("Bearer " + YOUR_ACCESS_TOKEN'). Or add `access_token : YOUR_ACCESS_TOKEN` in the body , but be sure that your request headers is `Content-Type: application/x-www-form-urlencoded`
+You need to include your access_token in the Authorization header ("Bearer " + YOUR_ACCESS_TOKEN'). Or add `access_token : YOUR_ACCESS_TOKEN` in the body , but be sure that your request headers is `Content-Type: application/json`
 
 
 #### Endpoint PUT: `/v2/<<account_id>>/locations/YOUR_STORE_ID`
@@ -913,7 +913,7 @@ Body:
 ```
 PUT /v2/<<<account_id>>>/locations/YOUR_STORE_ID HTTP/1.1
 Host: https://api.pinmeto.com
-Content-Type: 'application/x-www-form-urlencoded'
+Content-Type: 'Content-Type: application/json'
 Body:
 {
 	access_token: 'e7ecec1fd6b460fc2e2d12d8890a13368b497327',
@@ -940,12 +940,12 @@ Body:
 
 #### Curl call to update a location
 
-`curl -X PUT -H "Content-Type: application/x-www-form-urlencoded" -d 'locationDescriptor'='Malmoe' -d 'specialOpenHours'='[{"start": "2018-12-31","end":"2018-12-31","openTime":"1100", "closeTime": "1500", "isClosed": false, "label":"New Years Eve"}]' https://api.pinmeto.com/v2/<<account_id>>/locations/YOUR_STORE_ID/?access_token=YOUR_ACCESS_TOKEN`
+`curl -X PUT -H "Content-Type: application/json" -d 'locationDescriptor'='Malmoe' -d 'specialOpenHours'='[{"start": "2018-12-31","end":"2018-12-31","openTime":"1100", "closeTime": "1500", "isClosed": false, "label":"New Years Eve"}]' https://api.pinmeto.com/v2/<<account_id>>/locations/YOUR_STORE_ID/?access_token=YOUR_ACCESS_TOKEN`
 
 
 
 ## Create a location
-You need to include your access_token in the Authorization header ("Bearer " + YOUR_ACCESS_TOKEN'). Or add `access_token : YOUR_ACCESS_TOKEN` in the body , but be sure that your request headers is `Content-Type: application/x-www-form-urlencoded`
+You need to include your access_token in the Authorization header ("Bearer " + YOUR_ACCESS_TOKEN'). Or add `access_token : YOUR_ACCESS_TOKEN` in the body , but be sure that your request headers is `Content-Type: application/json`
 
 
 #### Endpoint POST: `/v2/<<account_id>>/locations`
@@ -1071,7 +1071,7 @@ Body:
 ```
 POST /v2/<<account_id>>/locations HTTP/1.1
 Host: https://api.pinmeto.com
-Content-Type: 'application/x-www-form-urlencoded'
+Content-Type: application/json'
 Body:
 {
 	access_token: 'token'
