@@ -808,19 +808,20 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 			<li><b>long</b>: (String, max length 750)</li>
 		</ul>
 	</li>
-	<li><b>contact</b>: (Object)
+	<li><b>contact</b>: (Object) <b>required</b>
 		<ul>
-			<li><b>phone</b>: (String)</li>
-			<li><b>homepage</b>: (String)</li>
-			<li><b>email</b>: (String)</li>
+			<li><b>phone</b>: (String, required)</li>
+			<li><b>homepage</b>: (String, required)</li>
+			<li><b>email</b>: (String, required)</li>
 		</ul>
 	</li>
-	<li><b>address</b>: (Object)
+	<li><b>address</b>: (Object) <b>required</b>
 		<ul>
 			<li><b>street</b>: (String)</li>
 			<li><b>zip</b>: (String)</li>
-			<li><b>city</b>: (String)</li>
-			<li><b>country</b>: (String)</li>
+			<li><b>city</b>: (String, required)</li>
+			<li><b>state</b>: (String, optional)</li>
+                        <li><b>country</b>: (String, required)</li>
 		</ul>
 	</li>
 	<li><b>permanentlyClosed</b>: (Boolean)</li>
@@ -968,17 +969,18 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 	<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 	<li><b>contact</b>: (Object) <b>required</b>
 		<ul>
-			<li><b>phone</b>: (String)</li>
-			<li><b>homepage</b>: (String)</li>
-			<li><b>email</b>: (String)</li>
+			<li><b>phone</b>: (String, required)</li>
+			<li><b>homepage</b>: (String, required)</li>
+			<li><b>email</b>: (String, required)</li>
 		</ul>
 	</li>
 	<li><b>address</b>: (Object) <b>required</b>
 		<ul>
 			<li><b>street</b>: (String)</li>
 			<li><b>zip</b>: (String)</li>
-			<li><b>city</b>: (String)</li>
-			<li><b>country</b>: (String)</li>
+			<li><b>city</b>: (String, required)</li>
+			<li><b>state</b>: (String, optional)</li>
+                        <li><b>country</b>: (String, required)</li>
 		</ul>
 	</li>
 	<li><b>permanentlyClosed</b>: (Boolean)</li>
