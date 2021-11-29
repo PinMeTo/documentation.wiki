@@ -799,6 +799,9 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 
 #### Properties to update
 
+There are no <b>required</b> properties for updating a location.
+<b>However</b>, if you want to update a field like 'address.street' or 'openHours.thu' you have to include all <b>required</b> fields in that property, not just the field you want to update.
+
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
 	<li ng-show="customFacebookName"><b>facebookName</b>: (String)</li-->
@@ -808,20 +811,20 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 			<li><b>long</b>: (String, max length 750)</li>
 		</ul>
 	</li>
-	<li><b>contact</b>: (Object) <b>required</b>
+	<li><b>contact</b>: (Object)
 		<ul>
-			<li><b>phone</b>: (String, required)</li>
-			<li><b>homepage</b>: (String, required)</li>
-			<li><b>email</b>: (String, required)</li>
+			<li><b>phone</b>: (String) <b>required</b></li>
+			<li><b>homepage</b>: (String) <b>required</b></li>
+			<li><b>email</b>: (String) <b>required</b></li>
 		</ul>
 	</li>
-	<li><b>address</b>: (Object) <b>required</b>
+	<li><b>address</b>: (Object)
 		<ul>
-			<li><b>street</b>: (String)</li>
-			<li><b>zip</b>: (String)</li>
-			<li><b>city</b>: (String, required)</li>
-			<li><b>state</b>: (String, optional)</li>
-                        <li><b>country</b>: (String, required)</li>
+			<li><b>street</b>: (String) <b>required</b></li>
+			<li><b>zip</b>: (String) <b>required</b></li>
+			<li><b>city</b>: (String) <b>required</b></li>
+			<li><b>state</b>: (String)</li>
+                        <li><b>country</b>: (String) <b>required</b></li>
 		</ul>
 	</li>
 	<li><b>permanentlyClosed</b>: (Boolean)</li>
@@ -831,33 +834,33 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 	<li><b>locationDescriptor</b>: (String)</li>
 	<li><b>location</b>: (Object)
 		<ul>
-			<li><b>lat</b>: (Number)</li>
-			<li><b>lon</b>: (Number)</li>
+			<li><b>lat</b>: (Number) <b>required</b></li>
+			<li><b>lon</b>: (Number) <b>required</b></li>
 		</ul>
 	</li>
 	<li><b>openHours</b>: (Object)
 		<ul>
-			<li><b>mon</b>: (Object)
+			<li><b>mon</b>: (Object) <b>required</b>
 				<ul>
 					<li><b>state<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.openHours}}"></sup></b>:
-						(String)</li>
-					<li><b>span</b>: (Array)
+						(String) <b>required</b></li>
+					<li><b>span</b>: (Array) <b>required</b>
 						<ul>
-							<li><b>open</b>: (String)</li>
-							<li><b>close</b>: (String)</li>
+							<li><b>open</b>: (String) <b>required</b></li>
+							<li><b>close</b>: (String) <b>required</b></li>
 						</ul>
 					</li>
 				</ul>
 			</li>
 			<li>...</li>
-			<li><b>sun</b>: (Object)
+			<li><b>sun</b>: (Object) <b>required</b>
 				<ul>
 					<li><b>state<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.openHours}}"></sup></b>:
-						(String)</li>
-					<li><b>span</b>: (Array)
+						(String) <b>required</b></li>
+					<li><b>span</b>: (Array) <b>required</b>
 						<ul>
-							<li><b>open</b>: (String)</li>
-							<li><b>close</b>: (String)</li>
+							<li><b>open</b>: (String) <b>required</b></li>
+							<li><b>close</b>: (String) <b>required</b></li>
 						</ul>
 					</li>
 				</ul>
@@ -867,12 +870,12 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 	<li><b>specialOpenHours<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.specialOpenHours}} {{description.specialOpenHours_update}}"></sup></b>:
 		(Array)
 		<ul>
-			<li><b>label</b>: (String)</li>
-			<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
-			<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
-			<li><b>openTime</b>: (String)</li>
-			<li><b>endTime</b>: (String)</li>
-			<li><b>isClosed</b>: (Boolean)</li>
+			<li><b>label</b>: (String) <b>required</b></li>
+			<li><b>start</b>: (ISO Date string, YYYY-MM-DD) <b>required</b></li>
+			<li><b>end</b>: (ISO Date string, YYYY-MM-DD) <b>required</b></li>
+			<li><b>openTime</b>: (String) <b>required</b></li>
+			<li><b>endTime</b>: (String) <b>required</b></li>
+			<li><b>isClosed</b>: (Boolean) <b>required</b></li>
 		</ul>
 	</li>
 	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
@@ -955,7 +958,7 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 
 #### Properties
 
-All properties are optional unless stated otherwise.
+All properties are optional unless stated otherwise. If an optional property contains <b>required</b> fields, those fields must be included if you wish to include the optional property.
 
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String) <b>required</b></li>
@@ -971,18 +974,18 @@ All properties are optional unless stated otherwise.
 	<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 	<li><b>contact</b>: (Object) <b>required</b>
 		<ul>
-			<li><b>phone</b>: (String) <b>required</b>)</li>
-			<li><b>homepage</b>: (String) <b>required</b>)</li>
-			<li><b>email</b>: (String) <b>required</b>)</li>
+			<li><b>phone</b>: (String) <b>required</b></li>
+			<li><b>homepage</b>: (String) <b>required</b></li>
+			<li><b>email</b>: (String) <b>required</b></li>
 		</ul>
 	</li>
 	<li><b>address</b>: (Object) <b>required</b>
 		<ul>
 			<li><b>street</b>: (String) <b>required</b></li>
 			<li><b>zip</b>: (String) <b>required</b></li>
-			<li><b>city</b>: (String) <b>required</b>)</li>
+			<li><b>city</b>: (String) <b>required</b></li>
 			<li><b>state</b>: (String)</li>
-                        <li><b>country</b>: (String) <b>required</b>)</li>
+                        <li><b>country</b>: (String) <b>required</b></li>
 		</ul>
 	</li>
         <li><b>location</b>: (Object) <b>required</b>
@@ -998,27 +1001,27 @@ All properties are optional unless stated otherwise.
 	<li><b>locationDescriptor</b>: (String)</li>
 	<li><b>openHours</b>: (Object)
 		<ul>
-			<li><b>mon</b>: (Object)
+			<li><b>mon</b>: (Object) <b>required</b>
 				<ul>
 					<li><b>state<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.openHours}}"></sup></b>:
-						(String)</li>
-					<li><b>span</b>: (Array)
+						(String) <b>required</b></li>
+					<li><b>span</b>: (Array) <b>required</b>
 						<ul>
-							<li><b>open</b>: (String)</li>
-							<li><b>close</b>: (String)</li>
+							<li><b>open</b>: (String) <b>required</b></li>
+							<li><b>close</b>: (String) <b>required</b></li>
 						</ul>
 					</li>
 				</ul>
 			</li>
 			<li>...</li>
-			<li><b>sun</b>: (Object)
+			<li><b>sun</b>: (Object) <b>required</b>
 				<ul>
 					<li><b>state<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.openHours}}"></sup></b>:
-						(String)</li>
-					<li><b>span</b>: (Array)
+						(String) <b>required</b></li>
+					<li><b>span</b>: (Array) <b>required</b>
 						<ul>
-							<li><b>open</b>: (String)</li>
-							<li><b>close</b>: (String)</li>
+							<li><b>open</b>: (String) <b>required</b></li>
+							<li><b>close</b>: (String) <b>required</b></li>
 						</ul>
 					</li>
 				</ul>
@@ -1028,12 +1031,12 @@ All properties are optional unless stated otherwise.
 	<li><b>specialOpenHours<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.specialOpenHours}}"></sup></b>:
 		(Array)
 		<ul>
-			<li><b>label</b>: (String)</li>
-			<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
-			<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
-			<li><b>openTime</b>: (String)</li>
-			<li><b>endTime</b>: (String)</li>
-			<li><b>isClosed</b>: (Boolean)</li>
+			<li><b>label</b>: (String) <b>required</b></li>
+			<li><b>start</b>: (ISO Date string, YYYY-MM-DD) <b>required</b></li>
+			<li><b>end</b>: (ISO Date string, YYYY-MM-DD) <b>required</b></li>
+			<li><b>openTime</b>: (String) <b>required</b></li>
+			<li><b>endTime</b>: (String) <b>required</b></li>
+			<li><b>isClosed</b>: (Boolean) <b>required</b></li>
 		</ul>
 	</li>
 	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
