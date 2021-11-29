@@ -813,9 +813,9 @@ There are no <b>required</b> properties for updating a location.
 	</li>
 	<li><b>contact</b>: (Object)
 		<ul>
-			<li><b>phone</b>: (String) <b>required</b></li>
-			<li><b>homepage</b>: (String) <b>required</b></li>
-			<li><b>email</b>: (String) <b>required</b></li>
+			<li><b>phone</b>: (String)</li>
+			<li><b>homepage</b>: (String)</li>
+			<li><b>email</b>: (String)</li>
 		</ul>
 	</li>
 	<li><b>address</b>: (Object)
@@ -974,9 +974,9 @@ All properties are optional unless stated otherwise. If an optional property con
 	<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 	<li><b>contact</b>: (Object) <b>required</b>
 		<ul>
-			<li><b>phone</b>: (String) <b>required</b></li>
-			<li><b>homepage</b>: (String) <b>required</b></li>
-			<li><b>email</b>: (String) <b>required</b></li>
+			<li><b>phone</b>: (String)</li>
+			<li><b>homepage</b>: (String)</li>
+			<li><b>email</b>: (String)</li>
 		</ul>
 	</li>
 	<li><b>address</b>: (Object) <b>required</b>
