@@ -955,10 +955,12 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 
 #### Properties
 
+All properties are optional unless stated otherwise.
+
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String) <b>required</b></li>
 <li ng-show="customFacebookName"><b>facebookName</b>: (String) <b>required</b></li-->
-        <li><b>name</b>: (String)</li>
+        <li><b>name</b>: (String) <b>required</b></li>
 	<li><b>storeId</b>: (String) <b>required</b></li>
 	<li><b>description</b>: (Object)
 		<ul>
@@ -969,18 +971,24 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 	<li><b style="text-decoration: line-through;">text</b> (deprecated, use shortDescription) : (String)</li>
 	<li><b>contact</b>: (Object) <b>required</b>
 		<ul>
-			<li><b>phone</b>: (String, required)</li>
-			<li><b>homepage</b>: (String, required)</li>
-			<li><b>email</b>: (String, required)</li>
+			<li><b>phone</b>: (String) <b>required</b>)</li>
+			<li><b>homepage</b>: (String) <b>required</b>)</li>
+			<li><b>email</b>: (String) <b>required</b>)</li>
 		</ul>
 	</li>
 	<li><b>address</b>: (Object) <b>required</b>
 		<ul>
-			<li><b>street</b>: (String)</li>
-			<li><b>zip</b>: (String)</li>
-			<li><b>city</b>: (String, required)</li>
-			<li><b>state</b>: (String, optional)</li>
-                        <li><b>country</b>: (String, required)</li>
+			<li><b>street</b>: (String) <b>required</b></li>
+			<li><b>zip</b>: (String) <b>required</b></li>
+			<li><b>city</b>: (String) <b>required</b>)</li>
+			<li><b>state</b>: (String)</li>
+                        <li><b>country</b>: (String) <b>required</b>)</li>
+		</ul>
+	</li>
+        <li><b>location</b>: (Object) <b>required</b>
+		<ul>
+			<li><b>lat</b>: (Number) <b>required</b></li>
+			<li><b>lon</b>: (Number) <b>required</b></li>
 		</ul>
 	</li>
 	<li><b>permanentlyClosed</b>: (Boolean)</li>
@@ -988,12 +996,6 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 	<li><b>isAlwaysOpen<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.isAlwaysOpen}}"></sup></b>:
 		(Boolean)</li>
 	<li><b>locationDescriptor</b>: (String)</li>
-	<li><b>location</b>: (Object) <b>required</b>
-		<ul>
-			<li><b>lat</b>: (Number)</li>
-			<li><b>lon</b>: (Number)</li>
-		</ul>
-	</li>
 	<li><b>openHours</b>: (Object)
 		<ul>
 			<li><b>mon</b>: (Object)
@@ -1028,7 +1030,7 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 		<ul>
 			<li><b>label</b>: (String)</li>
 			<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
-			<li><b>end</b>: (ISO Date strin, YYYY-MM-DD)</li>
+			<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
 			<li><b>openTime</b>: (String)</li>
 			<li><b>endTime</b>: (String)</li>
 			<li><b>isClosed</b>: (Boolean)</li>
