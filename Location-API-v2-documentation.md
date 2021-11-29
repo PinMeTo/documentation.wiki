@@ -800,7 +800,7 @@ You need to include your access_token in the Authorization header ("Bearer " + Y
 #### Properties to update
 
 There are no <b>required</b> properties for updating a location.
-<b>However</b>, if you want to update a field like 'address.street' or 'openHours.thu' you have to include all <b>required</b> fields in that property, not just the field you want to update.
+<b>However</b>, if you want to update a field like 'address.street' or 'openHours.thu' you have to include <b>all</b> fields in that property, not just the field you want to update.
 
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
