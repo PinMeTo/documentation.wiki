@@ -1,4 +1,3 @@
-
 ## Changes from v1
 
 ### Description
@@ -37,9 +36,9 @@ PinMeTo API v2 is JSON API for get and update information about your locations.
 
 - OpeningDate, temporarilyClosedUntil: formatted YYYY-MM-DD, to unset send '' or null
 - SpecialOpenHours: use [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) formatting of date strings
-ie. *YYYY-MM-DD*
-  - When setting closed dates (`isClosed: true`) an entry is needed for each day that is closed.
-  - Cannot last longer than 24 hours, must end at latest 1159.
+  ie. *YYYY-MM-DD*
+    - When setting closed dates (`isClosed: true`) an entry is needed for each day that is closed.
+    - Cannot last longer than 24 hours, must end at latest 1159.
 
 ## Recommendations
 
@@ -914,6 +913,8 @@ Body:
 
 #### Example of PUT request with access_token in the body
 
+> Important: When putting the token in the body, content type must be application/x-www-form-urlencoded (Example is using application/json)
+
 ```
 PUT /v2/<<<account_id>>>/locations/YOUR_STORE_ID HTTP/1.1
 Host: https://api.pinmeto.com
@@ -1075,6 +1076,8 @@ Body:
 
 #### Example of POST with token in body
 
+> Important: When putting the token in the body, content type must be application/x-www-form-urlencoded (Example is using application/json)
+
 ```
 POST /v2/<<account_id>>/locations HTTP/1.1
 Host: https://api.pinmeto.com
@@ -1148,4 +1151,3 @@ If a querystring parameter `upsert=true` is passed to [Create location](#create-
 
 
 If an error not covered by these messages occurs, a status code of 500 will be returned with the message “An error occurred.”
-
