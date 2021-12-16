@@ -789,7 +789,6 @@ If you have your access token you can get information about one location
 
 
 ## Update a location
-You need to include your access_token in the Authorization header ("Bearer " + YOUR_ACCESS_TOKEN'). Or add `access_token : YOUR_ACCESS_TOKEN` in the body , but be sure that your request headers is `Content-Type: application/json`
 
 
 #### Endpoint PUT: `/v2/<<account_id>>/locations/YOUR_STORE_ID`
@@ -920,7 +919,6 @@ Body:
 
 
 ## Create a location
-You need to include your access_token in the Authorization header ("Bearer " + YOUR_ACCESS_TOKEN'). Or add `access_token : YOUR_ACCESS_TOKEN` in the body , but be sure that your request headers is `Content-Type: application/json`
 
 
 #### Endpoint POST: `/v2/<<account_id>>/locations`
