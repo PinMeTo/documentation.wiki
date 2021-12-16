@@ -911,36 +911,6 @@ Body:
 }
 ```
 
-#### Example of PUT request with access_token in the body
-
-> Important: When putting the token in the body, content type must be application/x-www-form-urlencoded (Example is using application/json)
-
-```
-PUT /v2/<<<account_id>>>/locations/YOUR_STORE_ID HTTP/1.1
-Host: https://api.pinmeto.com
-Content-Type: 'Content-Type: application/json'
-Body:
-{
-	access_token: 'e7ecec1fd6b460fc2e2d12d8890a13368b497327',
-	locationDescriptor: 'API locationDescriptor',
-	address: {
-		street: 'testgatan 4',
-		zip: '217 41',
-		city: 'Malmö',
-		country: 'Sweden'
-	},
-	location: {
-		lat: 59.333755678571,
-		lon: 18.056143908447
-	},
-	contact: {
-		phone: '+46 70 2336879',
-		email: 'test@example.com',
-		homepage: 'http://www.google.com'
-	}
-}
-```
-
 
 
 #### Curl call to update a location
@@ -1074,36 +1044,6 @@ Body:
 }
 ```
 
-#### Example of POST with token in body
-
-> Important: When putting the token in the body, content type must be application/x-www-form-urlencoded (Example is using application/json)
-
-```
-POST /v2/<<account_id>>/locations HTTP/1.1
-Host: https://api.pinmeto.com
-Content-Type: application/json'
-Body:
-{
-	access_token: 'token'
-	storeId: 'store-id',
-	locationDescriptor: 'API locationDescriptor',
-	address: {
-		street: 'testgatan 4',
-		zip: '217 41',
-		city: 'Malmö',
-		country: 'Sweden'
-	},
-	location: {
-		lat: 59.333755678571,
-		lon: 18.056143908447
-	},
-	contact: {
-		phone: '+46 70 2336879',
-		email: 'test@example.com',
-		homepage: 'http://www.google.com'
-	}
-}
-```
 
 #### Curl call to create a location:
 
