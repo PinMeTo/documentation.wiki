@@ -23,7 +23,7 @@ Same token can be used for all apis, depends on setup in listings.
 [Documented here](Location-API-v1-documentation-(Deprecated))
 
 # Insights Api
-[Documented here](Insights-API-Documentation-(Beta))
+[Documented here](Insights-API-Documentation)
 
 # Example implementations
 A small collections is listed [here](Examples)
