@@ -28,7 +28,8 @@ These tokens are unique and should be stored securely.
 ```
 
 ### Curl call to get access_token
-To quickly validate that your app credentials work. Run this curl row in your terminal
+To quickly validate that your app credentials work, run this curl row in your terminal.
+The app_id/app_secret part for a curl call should **not** be concatenated and base64 encoded, just paste them in separated by a colon.
 
 `curl -d "grant_type=client_credentials" --user <<app_id>>:<<app_secret>> https://api.pinmeto.com/oauth/token`
 
