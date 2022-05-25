@@ -1022,6 +1022,7 @@ Host: https://api.pinmeto.com
 Content-Type: application/json
 Body:
 {
+        "name": "storeName",
 	"storeId": "store-id",
 	"locationDescriptor": "API locationDescriptor",
 	"address": {
