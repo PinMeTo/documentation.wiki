@@ -1046,7 +1046,7 @@ Body:
 
 #### Curl call to create a location:
 
-`curl -H "Content-Type: application/json" --data '{ "storeId": "0987654", "locationDescriptor": "API locationDescriptor","address": {"street": "testgatan 4","zip": "217 41","city": "Malmö","country": "Sweden"},"location": {"lat": 59.333755678571,"lon": 18.056143908447},"contact": {"phone": "+46 70 2336879","email": "test@example.com","homepage": "http://www.google.com"}}'  https://api.pinmeto.com/v2/&lt;&lt;account_id&gt;&gt;/locations/?access_token=YOUR_ACCESS_TOKEN`
+`curl -H "Content-Type: application/json" --data '{ "name": "storeName", "storeId": "0987654", "locationDescriptor": "API locationDescriptor","address": {"street": "testgatan 4","zip": "217 41","city": "Malmö","country": "Sweden"},"location": {"lat": 59.333755678571,"lon": 18.056143908447},"contact": {"phone": "+46 70 2336879","email": "test@example.com","homepage": "http://www.google.com"}}'  https://api.pinmeto.com/v2/&lt;&lt;account_id&gt;&gt;/locations/?access_token=YOUR_ACCESS_TOKEN`
 
 
 ## "Upsert" a location
