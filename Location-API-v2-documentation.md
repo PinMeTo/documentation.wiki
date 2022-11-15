@@ -797,9 +797,6 @@ If you have your access token you can get information about one location
 
 #### Properties to update
 
-There are no <b>required</b> properties for updating a location.
-<b>However</b>, if you want to update a field like 'address.street' or 'openHours.thu' you have to include <b>all</b> fields in that property, not just the field you want to update.
-
 <ul>
 	<!--li ng-show="customGoogleName"><b>googleName</b>: (String)</li>
 	<li ng-show="customFacebookName"><b>facebookName</b>: (String)</li-->
@@ -818,11 +815,11 @@ There are no <b>required</b> properties for updating a location.
 	</li>
 	<li><b>address</b>: (Object)
 		<ul>
-			<li><b>street</b>: (String) <b>required</b></li>
-			<li><b>zip</b>: (String) <b>required</b></li>
-			<li><b>city</b>: (String) <b>required</b></li>
+			<li><b>street</b>: (String)</li>
+			<li><b>zip</b>: (String)</li>
+			<li><b>city</b>: (String)</li>
 			<li><b>state</b>: (String)</li>
-                        <li><b>country</b>: (String) <b>required</b></li>
+                        <li><b>country</b>: (String)</li>
 		</ul>
 	</li>
 	<li><b>permanentlyClosed</b>: (Boolean)</li>
