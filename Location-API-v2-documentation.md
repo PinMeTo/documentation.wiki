@@ -829,33 +829,33 @@ If you have your access token you can get information about one location
 	<li><b>locationDescriptor</b>: (String)</li>
 	<li><b>location</b>: (Object)
 		<ul>
-			<li><b>lat</b>: (Number) <b>required</b></li>
-			<li><b>lon</b>: (Number) <b>required</b></li>
+			<li><b>lat</b>: (Number)</li>
+			<li><b>lon</b>: (Number)</li>
 		</ul>
 	</li>
 	<li><b>openHours</b>: (Object)
 		<ul>
-			<li><b>mon</b>: (Object) <b>required</b>
+			<li><b>mon</b>: (Object)
 				<ul>
 					<li><b>state<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.openHours}}"></sup></b>:
-						(String) <b>required</b></li>
-					<li><b>span</b>: (Array) <b>required</b>
+						(String)</li>
+					<li><b>span</b>: (Array)
 						<ul>
-							<li><b>open</b>: (String) <b>required</b></li>
-							<li><b>close</b>: (String) <b>required</b></li>
+							<li><b>open</b>: (String)</li>
+							<li><b>close</b>: (String)</li>
 						</ul>
 					</li>
 				</ul>
 			</li>
 			<li>...</li>
-			<li><b>sun</b>: (Object) <b>required</b>
+			<li><b>sun</b>: (Object)
 				<ul>
 					<li><b>state<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.openHours}}"></sup></b>:
-						(String) <b>required</b></li>
-					<li><b>span</b>: (Array) <b>required</b>
+						(String)</li>
+					<li><b>span</b>: (Array)
 						<ul>
-							<li><b>open</b>: (String) <b>required</b></li>
-							<li><b>close</b>: (String) <b>required</b></li>
+							<li><b>open</b>: (String)</li>
+							<li><b>close</b>: (String)</li>
 						</ul>
 					</li>
 				</ul>
@@ -865,12 +865,12 @@ If you have your access token you can get information about one location
 	<li><b>specialOpenHours<sup class="fa fa-info-circle fa-info-circle__small" pmt-popover="" popover-body="{{description.specialOpenHours}} {{description.specialOpenHours_update}}"></sup></b>:
 		(Array)
 		<ul>
-			<li><b>label</b>: (String) <b>required</b></li>
-			<li><b>start</b>: (ISO Date string, YYYY-MM-DD) <b>required</b></li>
-			<li><b>end</b>: (ISO Date string, YYYY-MM-DD) <b>required</b></li>
-			<li><b>openTime</b>: (String) <b>required</b></li>
-			<li><b>endTime</b>: (String) <b>required</b></li>
-			<li><b>isClosed</b>: (Boolean) <b>required</b></li>
+			<li><b>label</b>: (String)</li>
+			<li><b>start</b>: (ISO Date string, YYYY-MM-DD)</li>
+			<li><b>end</b>: (ISO Date string, YYYY-MM-DD)</li>
+			<li><b>openTime</b>: (String)</li>
+			<li><b>endTime</b>: (String)</li>
+			<li><b>isClosed</b>: (Boolean)</li>
 		</ul>
 	</li>
 	<li><b>googleName</b>: (String) - if google custom name is enabled</li>
