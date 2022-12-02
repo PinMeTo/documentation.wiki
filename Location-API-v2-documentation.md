@@ -646,12 +646,12 @@ If you have your access token you can get information about one location
 ```Javascript
 {
   "data": {
-    "name": "Name of location"
-		"storeId": "1337",
-		"description": {
-			"short": "The location marketing platform for chain businesses.",
-			"long": "The location marketing platform for chain businesses.",
-		},
+    "name": "Name of location",
+    "storeId": "1337",
+    "description": {
+      "short": "The location marketing platform for chain businesses.",
+      "long": "The location marketing platform for chain businesses.",
+    },
     "contact": {
       "phone": "+46 739 60 61 40",
       "email": "hello@pinmeto.com",
