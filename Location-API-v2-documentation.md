@@ -231,7 +231,7 @@ If you have your access token you can get information about all your locations.
 {
   "data": [
     {
-      "name": "Name of location"
+      "name": "Name of location",
       "storeId": "api-location",
       "description": {
         "short": "The location marketing platform for chain businesses.",
